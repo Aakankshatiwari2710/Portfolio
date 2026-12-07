@@ -593,6 +593,10 @@ header {
   color: var(--purple);
   font-size: 22px;
 }
+.project-project-icon i {
+  color: #a78bfa;
+  font-size: 22px;
+}
 
 .project-top span {
   color: var(--muted);
